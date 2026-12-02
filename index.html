@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>РОСБИОТЕХ</title>
+    <style>
+        /* Цвета */
+        :root {
+            --dark-green: #1A3A1A;
+            --cream: #F4F1EA;
+            --black: #1A1A1A;
+            --white: #FFFFFF;
+            --light-green: #8CC63F;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        body {
+            background-color: var(--cream);
+            color: var(--black);
+            overflow-x: hidden;
+        }
+
+        /* --- ОСНОВНОЙ КОНТЕНТ (КАРТИНКИ 1-4) --- */
+        .main-content img {
+            width: 100%;
+            display: block;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- КЛИКАБЕЛЬНЫЙ ТЕКСТ БОТА НА ПЕРВОМ СЛАЙДЕ --- */
+        .slide-wrapper {
+            position: relative;
+            display: block;
+        }
+
+        .bot-text-link {
+            position: absolute;
+            bottom: 6%; /* Положение снизу */
+            right: 5%;  /* Положение справа */
+            color: #FFFFFF;
+            text-decoration: none;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 22px;
+            text-align: right;
+            line-height: 1.4;
+            z-index: 10;
+            /* Тень, чтобы текст читался на любой картинке */
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.9); 
+            transition: 0.3s;
+        }
+
+        .bot-text-link:hover {
+            color: var(--light-green); /* При наведении становится салатовым */
+            text-decoration: underline;
+        }
+
+        .bot-text-link span {
+            font-size: 16px; /* Мелкий текст "Бот по всем вопросам:" */
+            color: #e0e0e0;
+            display: block;
+            margin-bottom: 2px;
+        }
+
+        /* --- 5-Я СЕКЦИЯ (ФУТЕР) --- */
+        .footer-section {
+            position: relative;
+            width: 100%;
+            min-height: 100vh;
+            background-image: url('image5.jpg'); /* Твоя 5 картинка */
+            background-size: cover;
+            background-position: center;
+            background-color: #1a1a1a;
+            padding: 80px 10%;
+            color: var(--white);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Лого слева, Контакты справа */
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: start;
+        }
+
+        /* Логотип слева */
+        .footer-logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            display: block;
+            margin-bottom: 30px;
+        }
+
+        /* Блок контактов (столбиком) */
+        .contacts-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .contacts-wrapper h4 {
+            font-size: 24px;
+            font-weight: normal;
+            margin-bottom: 10px;
+            color: var(--white);
+        }
+
+        /* --- ССЫЛКИ НА СОЦСЕТИ --- */
+        .social-icons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap; /* Чтобы не вылезали за экран на телефоне */
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            height: 45px;
+            padding: 0 15px;
+            background-color: #2a2a2a;
+            border-radius: 8px;
+            color: var(--light-green);
+            font-weight: bold;
+            font-size: 15px;
+            text-decoration: none;
+            transition: 0.3s;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .social-btn:hover {
+            background-color: #3a3a3a;
+            transform: translateY(-2px);
+            color: var(--white);
+        }
+
+        /* Карточки контактов */
+        .contact-block {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 15px;
+        }
+
+        .contact-block p {
+            font-size: 16px;
+            color: #a0a0a0;
+            margin-bottom: 4px;
+        }
+
+        .contact-link {
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            text-decoration: none;
+            font-size: 18px;
+            transition: color 0.2s;
+        }
+
+        .contact-link:hover {
+            color: var(--light-green);
+        }
+
+        .contact-link .icon {
+            color: var(--light-green);
+            margin-right: 12px;
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+
+        /* Адаптивность для мобильных */
+        @media (max-width: 800px) {
+            .footer-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            .footer-section {
+                padding: 50px 5%;
+            }
+            .bot-text-link {
+                font-size: 18px;
+                right: 4%;
+                bottom: 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ (КАРТИНКИ 1-4) -->
+    <div class="main-content">
+        <!-- Первая картинка с кликабельной ссылкой на бота -->
+        <div class="slide-wrapper">
+            <img src="image1.jpg" alt="Росбиотех Главная">
+            
+            <a href="https://t.me/rosbiotehpr_bot" target="_blank" class="bot-text-link">
+                <span>Бот по всем вопросам:</span>
+                @rosbiotehpr_bot
+            </a>
+        </div>
+        
+        <img src="image2.jpg" alt="Как добраться">
+        <img src="image3.jpg" alt="О нас">
+        <img src="image4.jpg" alt="Почему мы">
+    </div>
+
+    <!-- 5-Я СЕКЦИЯ (ФУТЕР С КОНТАКТАМИ) -->
+    <footer class="footer-section">
+        <div class="footer-container">
+            
+            <!-- ЛЕВАЯ КОЛОНКА: Логотип -->
+            <div class="footer-col">
+                <span class="footer-logo">РОСБИОТЕХ</span>
+            </div>
+
+            <!-- ПРАВАЯ КОЛОНКА: Контакты (столбиком) -->
+            <div class="contacts-wrapper">
+                <h4>Контакты</h4>
+                
+                <!-- Ссылки на соцсети -->
+                <div class="social-icons">
+                    <a href="https://vk.ru/rosbiotech_official" target="_blank" class="social-btn">ВКонтакте</a>
+                    <a href="https://t.me/rosbiotech_official" target="_blank" class="social-btn">Telegram</a>
+                    <a href="https://rutube.ru/u/rosbiotechofficial/" target="_blank" class="social-btn">RUTUBE</a>
+                    <a href="https://max.ru/rosbiotech_official" target="_blank" class="social-btn">MAX</a>
+                    <a href="https://dzen.ru/rosbiotech_official?utm_referrer=rosbiotech.ru" target="_blank" class="social-btn">Дзен</a>
+                </div>
+
+                <!-- Приемная комиссия -->
+                <div class="contact-block">
+                    <p>Приемная комиссия</p>
+                    <a href="tel:+78005503602" class="contact-link">
+                        <span class="icon">📞</span> +7 (800) 550-36-02
+                    </a>
+                    <a href="mailto:postupi@mgupp.ru" class="contact-link">
+                        <span class="icon">✉</span> postupi@mgupp.ru
+                    </a>
+                </div>
+
+                <!-- Общий отдел -->
+                <div class="contact-block">
+                    <p>Общий</p>
+                    <a href="tel:+74997500111" class="contact-link">
+                        <span class="icon">📞</span> +7 (499) 750-01-11
+                    </a>
+                    <a href="mailto:mgupp@mgupp.ru" class="contact-link">
+                        <span class="icon">✉</span> mgupp@mgupp.ru
+                    </a>
+                </div>
+
+                <!-- Пресс-служба -->
+                <div class="contact-block">
+                    <p>Пресс-служба</p>
+                    <a href="mailto:smi@mgupp.ru" class="contact-link">
+                        <span class="icon">✉</span> smi@mgupp.ru
+                    </a>
+                </div>
+                
+                <!-- Приемная ректора (ТВОЯ НОВАЯ ССЫЛКА) -->
+                <div class="contact-block">
+                    <a href="https://dekanat.rosbiotech.ru/reporting/reception_message.php" target="_blank" class="contact-link" style="margin-top: 10px;">
+                        <span class="icon">@</span> Приемная ректора
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
